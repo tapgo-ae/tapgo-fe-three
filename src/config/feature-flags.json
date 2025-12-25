@@ -1,0 +1,24 @@
+{
+  "showMaxFooter": false,
+  "showMiniFooter": true,
+  "showOrderHistory": false,
+  "_comment_menu": "Menu Page Feature Flags",
+  "menu": {
+    "showRating": false,
+    "showETA": false,
+    "showDineInLabel": false,
+    "showAvailabilityHours": false,
+    "enableBranchRestaurantLinks": false,
+    "showOrderType": false,
+    "showBranchAndMenuNames": false
+  },
+  "_comment_global": "Global App Feature Flags",
+  "global": {
+    "enableLanguageSwitch": true,
+    "enableOutOfServiceHoursBlocking": true
+  },
+  "_comment_checkout": "Checkout Page Feature Flags",
+  "checkout": {
+    "showOrderTypeSelection": false
+  }
+}
